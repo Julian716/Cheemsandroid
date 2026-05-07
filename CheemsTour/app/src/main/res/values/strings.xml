@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CheemsTour</string>
+    <string name="view_map">Ver Mapa</string>
+    <string name="add_trip">Agregar Viaje</string>
+    <string name="form_name">Nombre:</string>
+    <string name="form_city">Ciudad:</string>
+    <string name="form_save">Guardar</string>
+</resources>
